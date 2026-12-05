@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 130" width="1000" height="130" role="img" aria-label="Gracias por visitar · Thanks for stopping by">
+  <defs>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B2545"/>
+      <stop offset="0.6" stop-color="#1F4E79"/>
+      <stop offset="1" stop-color="#3FA7E0"/>
+    </linearGradient>
+  </defs>
+  <path fill="#6DD5FA" fill-opacity="0.18" d="M0,40 C220,10 380,70 580,40 S860,12 1000,40 L1000,130 L0,130 Z">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,40 C220,10 380,70 580,40 S860,12 1000,40 L1000,130 L0,130 Z;
+              M0,34 C220,66 380,12 580,44 S860,70 1000,36 L1000,130 L0,130 Z;
+              M0,40 C220,10 380,70 580,40 S860,12 1000,40 L1000,130 L0,130 Z"/>
+  </path>
+  <path fill="url(#fg)" fill-opacity="0.85" d="M0,58 C200,36 360,84 560,58 S850,36 1000,58 L1000,130 L0,130 Z">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,58 C200,36 360,84 560,58 S850,36 1000,58 L1000,130 L0,130 Z;
+              M0,54 C200,82 360,40 560,62 S850,84 1000,54 L1000,130 L0,130 Z;
+              M0,58 C200,36 360,84 560,58 S850,36 1000,58 L1000,130 L0,130 Z"/>
+  </path>
+  <text x="500" y="104" text-anchor="middle" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="16" fill="#E6F4FF">Gracias por visitar · Thanks for stopping by ✦</text>
+</svg>
